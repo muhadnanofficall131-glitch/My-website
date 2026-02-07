@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Website</title>
+    <style>
+        /* ===== CSS Start ===== */
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: green;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .service-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+            h2 {
+                font-size: 20px;
+            }
+        }
+        /* ===== CSS End ===== */
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Assalam-o-Alaikum</h1>
+    <p>Mera naam Adnan hai</p>
+
+    <h2>Main Web Development seekh raha hoon</h2>
+    <p>Yeh meri pehli client website hai</p>
+
+    <div class="service-box">
+        <h3>Web Development</h3>
+        <p>Professional websites with responsive design.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Design</h3>
+        <p>Modern and creative UI/UX design.</p>
+    </div>
+
+    <h2>Contact Form</h2>
+    <form onsubmit="sendMessage(); return false;">
+        <input type="text" id="name" placeholder="Your Name" required><br>
+        <input type="email" id="email" placeholder="Your Email" required><br>
+        <textarea id="message" placeholder="Your Message" rows="4" required></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<script>
+    // ===== JS Start =====
+    function sendMessage() {
+        let name = document.getElementById("name").value;
+        alert("Shukriya " + name + "! Your message has been received 😊");
+    }
+    // ===== JS End =====
+</script>
+
+</body>
+</html>
